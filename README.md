@@ -125,7 +125,7 @@ Mobile 2
 | I2C Module | 1 |
 | Active Buzzer | 1 |
 | Jumper Wires | ~15 |
-| Breadboard | 1 |
+| Power supply module | 1 |
 | 12V Adapter | 1 |
 | USB Cable | 1 |
 
